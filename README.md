@@ -1,6 +1,6 @@
 # Kazi
 
-<p align="center"><img src="assets/hero/Kazi-first-page.png" alt="Kazi mobile finance-management application presented in three smartphone mockups" width="100%"></p>
+<p align="center"><img src="assets/hero/Kazi-first-page.png" alt="Kazi mobile finance-management application presented in five smartphone mockups" width="100%"></p>
 
 <p align="center"><strong>A clearer way to manage the money you earn.</strong></p>
 
@@ -153,7 +153,7 @@ The Home screen brings together three important areas of the experience:
 
 Explore the Kazi experience through the interactive Figma prototype.
 
-[**Open the Kazi Interactive Prototype**](https://www.figma.com/proto/DsGJh5Y0TlH7BbQxkKvUQK/Kazi?page-id=0%3A1\&node-id=415-93\&p=f\&viewport=-641%2C-5063%2C0.67\&t=JN8jbyXxCO71heS3-1\&scaling=contain\&content-scaling=fixed)
+[**Open the Kazi Interactive Prototype**](https://www.figma.com/proto/DsGJh5Y0TlH7BbQxkKvUQK/Kazi?page-id=0%3A1&node-id=415-93&p=f&viewport=-641%2C-5063%2C0.67&t=JN8jbyXxCO71heS3-1&scaling=contain&content-scaling=fixed)
 
 The prototype demonstrates the intended screen navigation and interface interactions.
 
@@ -206,4 +206,9 @@ Kazi represents an exploration of how a more organised financial experience coul
 Beyond the interface itself, this project has been an opportunity to develop my skills in product thinking, UI/UX design, prototyping, component systems and professional design documentation.
 
 **Designed in Figma as an independent UI/UX project.**
+<p align="center">
+  <a href="mailto:Samuelnyamwaro8@gmail.com">Email</a> ·
+  <a href="https://www.instagram.com/vortiqart?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==">Instagram</a> ·
+  <a href="https://www.figma.com/proto/DsGJh5Y0TlH7BbQxkKvUQK/Kazi?page-id=0%3A1&node-id=415-93&p=f&viewport=-641%2C-5063%2C0.67&t=JN8jbyXxCO71heS3-1&scaling=contain&content-scaling=fixed">Prototype</a>
+</p>
 
