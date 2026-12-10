@@ -1,12 +1,12 @@
 # Kazi
 
-\<p align="center">   \<img src="assets/hero/Kazi-first-page.png" alt="Kazi mobile finance-management application presented in three smartphone mockups" width="100%"> \</p>
+<p align="center"><img src="assets/hero/Kazi-first-page.png" alt="Kazi mobile finance-management application presented in three smartphone mockups" width="100%"></p>
 
-\<p align="center">   \<strong>A clearer way to manage the money you earn.\</strong> \</p>
+<p align="center"><strong>A clearer way to manage the money you earn.</strong></p>
 
-\<p align="center">
-&#x20; UI/UX DESIGN · MOBILE APPLICATION CONCEPT · FIGMA PROTOTYPE
-\</p>
+<p align="center">
+UI/UX DESIGN · MOBILE APPLICATION CONCEPT · FIGMA PROTOTYPE
+</p>
 
 ---
 
@@ -92,31 +92,31 @@ The following screens demonstrate the main parts of the Kazi experience.
 
 Introduces the application and allows users to select their income sources and establish a monthly income goal.
 
-\<p align="center">   \<img src="assets/screens/onboard-2.png" alt="Kazi onboarding screen" width="300"> \</p>
+<p align="center"><img src="assets/screens/onboard-2.png" alt="Kazi onboarding screen" width="300"></p>
 
 ### 02. Home Dashboard
 
 Presents the Safe to Spend figure, weekly earnings and upcoming payments in one central dashboard.
 
-\<p align="center">   \<img src="assets/screens/home2.png" alt="Kazi home dashboard" width="300"> \</p>
+<p align="center"><img src="assets/screens/home2.png" alt="Kazi home dashboard" width="300"></p>
 
 ### 03. Payment Management
 
 Provides the interface for recording payments and organising relevant payment details.
 
-\<p align="center">   \<img src="assets/screens/payments.png" alt="Kazi payment management screen" width="300"> \</p>
+<p align="center"><img src="assets/screens/payments.png" alt="Kazi payment management screen" width="300"></p>
 
 ### 04. Savings and Goals
 
 Allows users to organise savings targets, view progress and explore income allocation towards financial goals.
 
-\<p align="center">   \<img src="assets/screens/savings-goals2.png" alt="Kazi savings and goals screen" width="300"> \</p>
+<p align="center"><img src="assets/screens/savings-goals2.png" alt="Kazi savings and goals screen" width="300"></p>
 
 ### 05. Financial Reports
 
 Presents an overview of earnings and income sources to help users understand their financial activity.
 
-\<p align="center">   \<img src="assets/screens/report2.png" alt="Kazi financial reports screen" width="300"> \</p>
+<p align="center"><img src="assets/screens/report2.png" alt="Kazi financial reports screen" width="300"></p>
 
 ## Design System
 
@@ -126,7 +126,7 @@ The design system was developed to ensure that the individual screens feel like 
 
 ### Visual Foundations and Components
 
-\<p align="center">   \<img src="assets/presentations/design-system.png" alt="Kazi design system showing colour palette, typography and reusable components" width="100%"> \</p>
+<p align="center"><img src="assets/presentations/design-system.png" alt="Kazi design system showing colour palette, typography and reusable components" width="100%"></p>
 
 The design system covers:
 
@@ -141,9 +141,9 @@ The design system covers:
 
 The Home screen brings together three important areas of the experience:
 
-\<p align="center">
-&#x20; \<img src="assets/presentations/home-closeup.png" alt="Annotated Kazi home dashboard showing key design decisions" width="100%">
-\</p>
+<p align="center">
+<img src="assets/presentations/home-closeup.png" alt="Annotated Kazi home dashboard showing key design decisions" width="100%">
+</p>
 
 - **Safe to spend:** Makes the available-spending concept immediately visible.
 - **Weekly earnings:** Helps users recognise changes in their income patterns.
